@@ -42,7 +42,7 @@ int main() {
         cout << "The area of the circle is: " << area << endl;
     }
     else if (choice == 3.0) {
-        cout << "Goodbye!" << endl;
+        cout << "Exiting program." << endl;
         return 0;
     }
     else {
